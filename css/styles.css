@@ -64,7 +64,6 @@ h1, h2, h3, h4, h5, h6 {
     width: 200px;
 }
 .banner__logo {
-    max-width: 70%;
     max-height: 70%;
     display: block;
 }
@@ -176,3 +175,4 @@ span {
         margin-right: 10px;
     }
 }
+

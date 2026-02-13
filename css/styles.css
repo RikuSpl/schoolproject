@@ -134,15 +134,45 @@ span {
 .grid {
     display: flex;
     flex-wrap: wrap;
-
+    justify-content: center;
 }
 
 .grid__item {
     font-size: 2.5rem;
     color: var(--green);
     box-sizing: border-box;
-    margin-right: 100px;
+    margin-right: 50px;
+    margin-left: 50px;
 }
 .grid__item h5 {
-    font-size: 1.4rem;
+    font-size: 1rem;
+
+}
+
+@media screen and (max-width: 600px) {
+    .grid__item {
+        margin-right: 15px;
+        margin-left: 15px;
+    }
+}
+@media screen and (max-width: 550px) {
+    .banner__logo { max-height: 50%;}
+    .ctabox__content p{
+        font-size: 1.05rem;
+        margin-right: 20px;
+    }
+    .ctabox__heading {
+        margin-right: 20px;
+    }
+}
+
+@media screen and (max-width: 370px) {
+    .banner__logo { max-height: 40%;}
+    .ctabox__content p{
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+    .ctabox__heading {
+        margin-right: 10px;
+    }
 }
